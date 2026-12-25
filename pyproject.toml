@@ -48,7 +48,7 @@ dev = [
   "pre-commit",
   "pytest",
   "pytest-cov",
-  "ruff==0.14.14",
+  "ruff==0.17.8",
 ]
 # Backward-compatible aliases (runtime deps are already part of base install)
 geo = [
